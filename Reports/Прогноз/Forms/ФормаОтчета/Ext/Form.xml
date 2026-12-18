@@ -145,6 +145,7 @@
 							<TitleLocation>None</TitleLocation>
 							<TableLocation>None</TableLocation>
 							<ValuesSelectionMode>None</ValuesSelectionMode>
+							<IntervalsSelectionMode>None</IntervalsSelectionMode>
 							<ContextMenu name="ДиаграммаКонтекстноеМеню" id="65"/>
 							<ExtendedTooltip name="ДиаграммаРасширеннаяПодсказка" id="66"/>
 							<Table name="ДиаграммаТаблица" id="67">
@@ -726,7 +727,7 @@
 						<d4p1:top>0</d4p1:top>
 						<d4p1:bottom>0.92</d4p1:bottom>
 					</d4p1:elementsTitle>
-					<d4p1:borderColor>style:BorderColor</d4p1:borderColor>
+					<d4p1:borderColor>auto</d4p1:borderColor>
 					<d4p1:border width="1">
 						<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
 					</d4p1:border>
