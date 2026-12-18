@@ -75,6 +75,7 @@
 				</InputField>
 				<InputField name="Тур" id="94">
 					<DataPath>Объект.Тур</DataPath>
+					<CreateButton>true</CreateButton>
 					<ChooseType>false</ChooseType>
 					<ChoiceParameterLinks>
 						<xr:Link>
@@ -603,6 +604,7 @@
 													<DataPath>ИгрСНачалаСезонаГости</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -673,6 +675,7 @@
 													<DataPath>ОчкиГости</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -744,6 +747,7 @@
 													<DataPath>ПобедГости</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -815,6 +819,7 @@
 													<DataPath>НичьихГости</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -886,6 +891,7 @@
 													<DataPath>ПроигрышейГости</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -956,6 +962,7 @@
 													<DataPath>КоличествоГоловГости</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -1021,6 +1028,7 @@
 													<DataPath>РезультативностьГости</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -1068,6 +1076,7 @@
 												<LabelField name="ПропущеноГости" id="486">
 													<DataPath>ПропущеноГости</DataPath>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -1129,6 +1138,7 @@
 												<LabelField name="ПоследняяСерияГостевая" id="432">
 													<DataPath>ПоследняяСерияГостевая</DataPath>
 													<TitleLocation>None</TitleLocation>
+													<HorizontalAlign>Left</HorizontalAlign>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
