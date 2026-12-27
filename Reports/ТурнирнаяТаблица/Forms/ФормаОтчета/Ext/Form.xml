@@ -61,13 +61,7 @@
 					<DataPath>Отчет.Чемпионат</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<ChooseType>false</ChooseType>
-					<ChoiceParameterLinks>
-						<xr:Link>
-							<xr:Name>Отбор.Ссылка</xr:Name>
-							<xr:DataPath xsi:type="xs:string">Чемпионаты</xr:DataPath>
-							<xr:ValueChange>Clear</xr:ValueChange>
-						</xr:Link>
-					</ChoiceParameterLinks>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
 					<ContextMenu name="ЧемпионатКонтекстноеМеню" id="8"/>
 					<ExtendedTooltip name="ЧемпионатРасширеннаяПодсказка" id="9"/>
 					<Events>
