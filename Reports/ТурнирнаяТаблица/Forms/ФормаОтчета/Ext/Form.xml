@@ -144,8 +144,7 @@
 					<ToolTip>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Сравнение с прошлым сезоном
-Если установлен флаг "Показывать разницу мячей", то выводится количество очков, иначе количество голов</v8:content>
+							<v8:content>Сравнение с прошлым сезоном</v8:content>
 						</v8:item>
 					</ToolTip>
 					<CheckBoxType>Auto</CheckBoxType>
