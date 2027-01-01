@@ -50,7 +50,7 @@
 					<ExtendedTooltip name="СформироватьРасширеннаяПодсказка" id="18"/>
 				</Button>
 				<InputField name="Команды" id="12">
-					<DataPath>_Команды</DataPath>
+					<DataPath>Клубы</DataPath>
 					<Wrap>false</Wrap>
 					<ClearButton>true</ClearButton>
 					<CreateButton>false</CreateButton>
@@ -306,7 +306,12 @@
 				<d4p1:valuesEditMode>DontUse</d4p1:valuesEditMode>
 			</Settings>
 		</Attribute>
-		<Attribute name="_Команды" id="3">
+		<Attribute name="Кеш" id="4">
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Клубы" id="5">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -318,16 +323,11 @@
 			</Type>
 			<FillCheck>ShowError</FillCheck>
 			<Save>
-				<Field>_Команды</Field>
+				<Field>Клубы</Field>
 			</Save>
 			<Settings xsi:type="v8:TypeDescription">
 				<v8:Type>cfg:CatalogRef.Команды</v8:Type>
 			</Settings>
-		</Attribute>
-		<Attribute name="Кеш" id="4">
-			<Type>
-				<v8:Type>v8:ValueListType</v8:Type>
-			</Type>
 		</Attribute>
 	</Attributes>
 	<Commands>
