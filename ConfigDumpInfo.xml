@@ -367,8 +367,8 @@
 			<Metadata name="Report.ВозрастныеГруппы.TabularSection.Данные.Attribute.Группа" id="db0ea328-fdf9-4800-a7c8-1d5d57a2780e"/>
 		</Metadata>
 		<Metadata name="Report.ВозрастныеГруппы.Command.ВозрастныеГруппы.CommandModule" id="0bca8601-502f-4d2e-ab6d-784f7fbc7d19.2" configVersion="d7cb86c93fadb74194e5375e9884ec8000000000"/>
-		<Metadata name="Report.ВозрастныеГруппы.Form.ФормаОтчета" id="80a5909c-daaf-4043-a5bb-4c148d2eb520" configVersion="b7a11b7b9f8e654c9a32f5f56e9510c200000000"/>
-		<Metadata name="Report.ВозрастныеГруппы.Form.ФормаОтчета.Form" id="80a5909c-daaf-4043-a5bb-4c148d2eb520.0" configVersion="b8afb6197d4b9840b4a6f723cf31601700000000"/>
+		<Metadata name="Report.ВозрастныеГруппы.Form.ФормаОтчета" id="80a5909c-daaf-4043-a5bb-4c148d2eb520" configVersion="dcfe1e71e863c74eacb6cb4cf14e181700000000"/>
+		<Metadata name="Report.ВозрастныеГруппы.Form.ФормаОтчета.Form" id="80a5909c-daaf-4043-a5bb-4c148d2eb520.0" configVersion="5936dd64b933014e8ca1e1a6e3398cc300000000"/>
 		<Metadata name="Report.Галерея" id="493c8e32-a08e-492c-9270-042bf87d9442" configVersion="ac4cb23ff2888440a1d7201720fc6cc300000000">
 			<Metadata name="Report.Галерея.Attribute.Команда" id="13594bff-d6d0-4ee0-8bac-3dee7e6f8eea"/>
 			<Metadata name="Report.Галерея.Command.КомандаГалерея" id="61e66220-9855-472a-b922-60c66c7fa13a"/>
@@ -590,8 +590,8 @@
 		</Metadata>
 		<Metadata name="Report.Участие.Command.КомандаУчастие.CommandModule" id="fa42db2c-584c-4ed2-b1bc-eb780ce751fd.2" configVersion="04635e53baca3d4fbed54cbbb46d683700000000"/>
 		<Metadata name="Report.Участие.Command.КомандаУчастиеИгрока.CommandModule" id="5715df65-7194-4425-9d77-00fdfe3a4c47.2" configVersion="e8ed1d2d328e91478ac5561c6323c2ef00000000"/>
-		<Metadata name="Report.Участие.Form.ФормаОтчета" id="810bc797-f1fa-419d-81ed-4980bca781a3" configVersion="f4e3ef934dece44dac8c57c7fbbbbba400000000"/>
-		<Metadata name="Report.Участие.Form.ФормаОтчета.Form" id="810bc797-f1fa-419d-81ed-4980bca781a3.0" configVersion="83667918705ab246b55eaf544e15810d00000000"/>
+		<Metadata name="Report.Участие.Form.ФормаОтчета" id="810bc797-f1fa-419d-81ed-4980bca781a3" configVersion="d3c45072fed9ac4da21aebec4b06046000000000"/>
+		<Metadata name="Report.Участие.Form.ФормаОтчета.Form" id="810bc797-f1fa-419d-81ed-4980bca781a3.0" configVersion="ec7c95cb38ca5448917ad30e2c75292600000000"/>
 		<Metadata name="Report.Участие.Form.ФормаОтчетаИгрок" id="748d1d3a-2e32-485a-bb6c-61f7a66d1ebb" configVersion="01d928c1d581f343baa298d65ceb488700000000"/>
 		<Metadata name="Report.Участие.Form.ФормаОтчетаИгрок.Form" id="748d1d3a-2e32-485a-bb6c-61f7a66d1ebb.0" configVersion="a9ace555f0bcef45a737ccbc69cf4c7a00000000"/>
 		<Metadata name="Report.Хронология" id="2837c1c0-a424-496d-959c-b6dba680b2de" configVersion="9fe1925c6ddc6f4199e70aa80c62ba8300000000">
